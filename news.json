@@ -1,0 +1,967 @@
+{
+  "schemaVersion": 1,
+  "lastAttemptAt": "2026-12-19T20:22:27.701Z",
+  "lastSuccessAt": "2026-12-19T20:22:27.701Z",
+  "sources": [
+    {
+      "id": "cisa-alerts",
+      "publisher": "CISA",
+      "status": "ok",
+      "error": null,
+      "lastSuccessAt": "2026-12-19T20:22:27.701Z",
+      "articleCount": 30,
+      "etag": null,
+      "lastModified": null
+    },
+    {
+      "id": "cisa-news",
+      "publisher": "CISA",
+      "status": "ok",
+      "error": null,
+      "lastSuccessAt": "2026-12-19T20:22:27.701Z",
+      "articleCount": 10,
+      "etag": null,
+      "lastModified": null
+    },
+    {
+      "id": "bleepingcomputer",
+      "publisher": "BleepingComputer",
+      "status": "ok",
+      "error": null,
+      "lastSuccessAt": "2026-12-19T20:22:27.701Z",
+      "articleCount": 15,
+      "etag": "51649ac2dcae7ef39efc935edeef6b81",
+      "lastModified": "Sat, 19 Dec 2026 20:12:57 GMT"
+    },
+    {
+      "id": "thehackernews",
+      "publisher": "The Hacker News",
+      "status": "ok",
+      "error": null,
+      "lastSuccessAt": "2026-12-19T20:22:27.701Z",
+      "articleCount": 50,
+      "etag": null,
+      "lastModified": "Sat, 19 Dec 2026 18:54:54 GMT"
+    },
+    {
+      "id": "krebs",
+      "publisher": "Krebs on Security",
+      "status": "ok",
+      "error": null,
+      "lastSuccessAt": "2026-12-19T20:22:27.701Z",
+      "articleCount": 10,
+      "etag": null,
+      "lastModified": "Sat, 19 Dec 2026 20:19:12 GMT"
+    },
+    {
+      "id": "tsec",
+      "publisher": "tsec.ai",
+      "status": "unavailable",
+      "error": "No RSS feed published",
+      "lastSuccessAt": null,
+      "articleCount": 0
+    }
+  ],
+  "articles": [
+    {
+      "headline": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+      "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects…",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-19T15:26:32.000Z",
+      "category": "Malware",
+      "severity": "medium",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware"
+    },
+    {
+      "headline": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+      "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-19T15:17:34.000Z",
+      "category": "Data Breach",
+      "severity": "high",
+      "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003"
+    },
+    {
+      "headline": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+      "summary": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is not out of the flaw's reach just because Multipath TCP is…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-19T07:23:54.000Z",
+      "category": "Vulnerability",
+      "severity": "critical",
+      "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html"
+    },
+    {
+      "headline": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+      "summary": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. \"This will help personalise your experience and show you better content, including…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-19T06:57:04.000Z",
+      "category": "AI Security",
+      "severity": "high",
+      "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html"
+    },
+    {
+      "headline": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-19T06:49:06.000Z",
+      "category": "Vulnerability",
+      "severity": "critical",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html"
+    },
+    {
+      "headline": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+      "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-18T22:41:27.000Z",
+      "category": "Data Breach",
+      "severity": "high",
+      "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients"
+    },
+    {
+      "headline": "FreshBooks takes accounting platform offline after security threat",
+      "summary": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-18T21:11:31.000Z",
+      "category": "General",
+      "severity": "info",
+      "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat"
+    },
+    {
+      "headline": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+      "summary": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-18T20:12:09.000Z",
+      "category": "General",
+      "severity": "info",
+      "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales"
+    },
+    {
+      "headline": "Side-channel attack could leak 1Password vault data to any site",
+      "summary": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-18T19:54:51.000Z",
+      "category": "Data Breach",
+      "severity": "high",
+      "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site"
+    },
+    {
+      "headline": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+      "summary": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. \"SUOMIRAT is delivered as a malicious loader DLL that decrypts…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-18T17:45:31.000Z",
+      "category": "Malware",
+      "severity": "high",
+      "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html"
+    },
+    {
+      "headline": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+      "summary": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure. The list of exploited…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-18T17:44:35.000Z",
+      "category": "Vulnerability",
+      "severity": "critical",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
+    },
+    {
+      "headline": "Chatbots Are Your Frontline and Your Biggest Risk",
+      "summary": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security testing and continuously updated guardrails to govern chatbot…",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-18T15:00:10.000Z",
+      "category": "AI Security",
+      "severity": "info",
+      "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk"
+    },
+    {
+      "headline": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+      "summary": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security advisories. LiteLLM is an…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-18T12:02:23.000Z",
+      "category": "Vulnerability",
+      "severity": "medium",
+      "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html"
+    },
+    {
+      "headline": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+      "summary": "CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-146857 Mitel MiCollab SQL Injection Vulnerability CVE-2026-146859 Mitel MiCollab OS Command Injection Vulnerability CVE-2026-146868…",
+      "publisher": "CISA",
+      "publishedAt": "2026-12-18T12:00:00.000Z",
+      "category": "Vulnerability",
+      "severity": "critical",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "headline": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+      "summary": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru. It's assessed that the goal of the campaign is to target think-tank fellows, former officials, and outside…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-18T11:37:38.000Z",
+      "category": "Nation-State",
+      "severity": "medium",
+      "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html"
+    },
+    {
+      "headline": "How to Prove Your AI Guardrails Stop Real Attacks",
+      "summary": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one. The controls around AI applications haven't progressed to the same standard yet. Most went into…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-18T11:25:19.000Z",
+      "category": "AI Security",
+      "severity": "medium",
+      "url": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html"
+    },
+    {
+      "headline": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+      "summary": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-18T11:24:48.000Z",
+      "category": "Vulnerability",
+      "severity": "critical",
+      "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks"
+    },
+    {
+      "headline": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+      "summary": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks. Two of the most serious let an attacker slip hidden requests past the proxy, and a third makes it skip…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-18T11:13:35.000Z",
+      "category": "Vulnerability",
+      "severity": "medium",
+      "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html"
+    },
+    {
+      "headline": "Deloitte data breach exposed info of nearly 390,000 employees",
+      "summary": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-18T10:20:40.000Z",
+      "category": "Data Breach",
+      "severity": "high",
+      "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees"
+    },
+    {
+      "headline": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+      "summary": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-18T09:16:32.000Z",
+      "category": "Vulnerability",
+      "severity": "medium",
+      "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks"
+    },
+    {
+      "headline": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-18T08:56:08.000Z",
+      "category": "Vulnerability",
+      "severity": "critical",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
+    },
+    {
+      "headline": "1Password links November security breach to fake job interview",
+      "summary": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-18T08:13:51.000Z",
+      "category": "Data Breach",
+      "severity": "high",
+      "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview"
+    },
+    {
+      "headline": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+      "summary": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in two reports published yesterday. The company found no…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-18T06:04:58.000Z",
+      "category": "General",
+      "severity": "high",
+      "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html"
+    },
+    {
+      "headline": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+      "summary": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week. Both are high-severity privilege escalation flaws, meaning an attacker who already holds a…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-18T06:00:54.000Z",
+      "category": "Vulnerability",
+      "severity": "high",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html"
+    },
+    {
+      "headline": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+      "summary": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape flaw…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-18T05:21:43.000Z",
+      "category": "Vulnerability",
+      "severity": "high",
+      "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html"
+    },
+    {
+      "headline": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+      "summary": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild. The vulnerability, tracked as CVE-2026-152654 (CVSS score: 9.8), has been described as a case of…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-18T05:21:26.000Z",
+      "category": "Vulnerability",
+      "severity": "critical",
+      "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html"
+    },
+    {
+      "headline": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+      "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to execute arbitrary code on the system. Four of the 13…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-18T05:18:19.000Z",
+      "category": "Vulnerability",
+      "severity": "high",
+      "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html"
+    },
+    {
+      "headline": "Booking.com warns of third-party breach exposing ID verification data",
+      "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-17T20:19:23.000Z",
+      "category": "Data Breach",
+      "severity": "high",
+      "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data"
+    },
+    {
+      "headline": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+      "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-17T19:48:21.000Z",
+      "category": "Vulnerability",
+      "severity": "critical",
+      "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html"
+    },
+    {
+      "headline": "Redis suffers security breach exposing customer database backups",
+      "summary": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-17T19:24:00.000Z",
+      "category": "Data Breach",
+      "severity": "high",
+      "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups"
+    },
+    {
+      "headline": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+      "summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-17T18:55:47.000Z",
+      "category": "Vulnerability",
+      "severity": "critical",
+      "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html"
+    },
+    {
+      "headline": "Germany sends Android device alerts to Keenadu malware victims",
+      "summary": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-17T17:32:37.000Z",
+      "category": "Malware",
+      "severity": "high",
+      "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims"
+    },
+    {
+      "headline": "PHP fixes two critical RCE flaws in Apache mod_php",
+      "summary": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-17T16:38:25.000Z",
+      "category": "Vulnerability",
+      "severity": "critical",
+      "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php"
+    },
+    {
+      "headline": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
+      "summary": "The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-17T15:29:51.000Z",
+      "category": "AI Security",
+      "severity": "info",
+      "url": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy"
+    },
+    {
+      "headline": "NemesIIS exploitation: From reconnaissance to ransomware",
+      "summary": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential compromises, verify patches, and limit the impact of…",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-17T15:01:11.000Z",
+      "category": "Ransomware",
+      "severity": "high",
+      "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware"
+    },
+    {
+      "headline": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
+      "summary": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to the advisories published today. Where a server's setup allows…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-17T14:55:00.000Z",
+      "category": "Vulnerability",
+      "severity": "critical",
+      "url": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html"
+    },
+    {
+      "headline": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+      "summary": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without the need for compromising a single…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-17T14:49:19.000Z",
+      "category": "AI Security",
+      "severity": "high",
+      "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html"
+    },
+    {
+      "headline": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+      "summary": "Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-17T14:27:54.000Z",
+      "category": "Vulnerability",
+      "severity": "high",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks"
+    },
+    {
+      "headline": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
+      "summary": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week. Its author says it is mostly the work of an AI, and that no human has fully checked it. By his own rough estimate, it also…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-17T14:24:20.000Z",
+      "category": "AI Security",
+      "severity": "medium",
+      "url": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html"
+    },
+    {
+      "headline": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
+      "summary": "A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app. Researchers at the University of Toronto's Citizen Lab reconstructed the attack, linked it to the…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-17T13:51:19.000Z",
+      "category": "Vulnerability",
+      "severity": "high",
+      "url": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html"
+    },
+    {
+      "headline": "TikTok fined $2 bilion in Europe over addictive design",
+      "summary": "The European Commission has fined TikTok a record €1.91 billion (approximately $2 billion) for breaching the EU's Digital Services Act (DSA) by failing to address how its addictive design affects users' well-being. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-17T13:24:48.000Z",
+      "category": "Data Breach",
+      "severity": "info",
+      "url": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design"
+    },
+    {
+      "headline": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
+      "summary": "Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN). \"It serves malicious JavaScript from the genuine jsDelivr CDN, disguised as Vue, jQuery and Bootstrap,\" Reflectiz security…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-17T12:57:41.000Z",
+      "category": "Malware",
+      "severity": "medium",
+      "url": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html"
+    },
+    {
+      "headline": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
+      "summary": "AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry. While this is a big area of concern, it is also tremendously exciting and presents numerous areas of opportunities. On…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-17T12:40:00.000Z",
+      "category": "Vulnerability",
+      "severity": "critical",
+      "url": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html"
+    },
+    {
+      "headline": "Microsoft: Users may need to reinstall Windows to fix update failures",
+      "summary": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-17T12:21:42.000Z",
+      "category": "General",
+      "severity": "info",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall"
+    },
+    {
+      "headline": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+      "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-133146 Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability&nbsp; CVE-2026-151754 Barracuda Email Security…",
+      "publisher": "CISA",
+      "publishedAt": "2026-12-17T12:00:00.000Z",
+      "category": "Vulnerability",
+      "severity": "critical",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "headline": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
+      "summary": "Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode. The FTC said the settlement is the largest amount ever obtained for a violation of…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-17T11:30:39.000Z",
+      "category": "AI Security",
+      "severity": "info",
+      "url": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html"
+    },
+    {
+      "headline": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+      "summary": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-17T11:19:46.000Z",
+      "category": "Vulnerability",
+      "severity": "high",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited"
+    },
+    {
+      "headline": "New GhostBroker Android malware uses 133 exploits to root devices",
+      "summary": "A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root devices. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-17T10:00:00.000Z",
+      "category": "Vulnerability",
+      "severity": "high",
+      "url": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices"
+    },
+    {
+      "headline": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
+      "summary": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC. UPDATE: PHP patches 15 security…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-17T08:47:35.000Z",
+      "category": "Vulnerability",
+      "severity": "medium",
+      "url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html"
+    },
+    {
+      "headline": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+      "summary": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday. The appliances filter an organization's email. The company has released a…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-17T08:36:28.000Z",
+      "category": "Vulnerability",
+      "severity": "critical",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html"
+    },
+    {
+      "headline": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
+      "summary": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia, as well as consultancies, law firms, and advisory…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-17T08:30:11.000Z",
+      "category": "Phishing",
+      "severity": "medium",
+      "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html"
+    },
+    {
+      "headline": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+      "summary": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident. Files copied from the system's databases are believed to include employees' phone numbers and text…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-17T08:01:26.000Z",
+      "category": "Data Breach",
+      "severity": "high",
+      "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html"
+    },
+    {
+      "headline": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+      "summary": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives applications a web interface to site content, and only sites with it installed are affected. Fixed…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-17T07:14:15.000Z",
+      "category": "Vulnerability",
+      "severity": "critical",
+      "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html"
+    },
+    {
+      "headline": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+      "summary": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the GUI component of FortiWeb that could allow a remote…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-17T05:16:22.000Z",
+      "category": "Vulnerability",
+      "severity": "high",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html"
+    },
+    {
+      "headline": "US Justice Department confirms cyberattack amid AI hacking wave",
+      "summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-17T01:34:34.000Z",
+      "category": "AI Security",
+      "severity": "high",
+      "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave"
+    },
+    {
+      "headline": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+      "summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-16T22:32:21.000Z",
+      "category": "Data Breach",
+      "severity": "high",
+      "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers"
+    },
+    {
+      "headline": "Hostelworld data breach exposes guest bookings, contact details",
+      "summary": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-16T21:37:40.000Z",
+      "category": "Data Breach",
+      "severity": "high",
+      "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details"
+    },
+    {
+      "headline": "Resy dining reservation service taken offline after security incident",
+      "summary": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-16T20:46:03.000Z",
+      "category": "General",
+      "severity": "info",
+      "url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident"
+    },
+    {
+      "headline": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+      "summary": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-16T20:42:34.000Z",
+      "category": "Vulnerability",
+      "severity": "high",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts"
+    },
+    {
+      "headline": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+      "summary": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions. The flaw is tracked as…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-16T19:26:51.000Z",
+      "category": "Vulnerability",
+      "severity": "high",
+      "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html"
+    },
+    {
+      "headline": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+      "summary": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-16T19:04:36.000Z",
+      "category": "Vulnerability",
+      "severity": "critical",
+      "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks"
+    },
+    {
+      "headline": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+      "summary": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device. It sits in the…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-16T18:49:03.000Z",
+      "category": "Vulnerability",
+      "severity": "critical",
+      "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html"
+    },
+    {
+      "headline": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+      "summary": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-16T18:15:05.000Z",
+      "category": "Vulnerability",
+      "severity": "high",
+      "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands"
+    },
+    {
+      "headline": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+      "summary": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets. The agency said it sends commands to…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-16T17:00:55.000Z",
+      "category": "Malware",
+      "severity": "high",
+      "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html"
+    },
+    {
+      "headline": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+      "summary": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week. The access issue has been mitigated, and the…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-16T16:56:17.000Z",
+      "category": "Data Breach",
+      "severity": "high",
+      "url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html"
+    },
+    {
+      "headline": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
+      "summary": "A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows CHKDSK operation. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-16T16:46:07.000Z",
+      "category": "Malware",
+      "severity": "high",
+      "url": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives"
+    },
+    {
+      "headline": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute arbitrary commands. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-16T15:28:51.000Z",
+      "category": "Vulnerability",
+      "severity": "critical",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks"
+    },
+    {
+      "headline": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
+      "summary": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an Italian organization. The malware was…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-16T15:16:11.000Z",
+      "category": "Malware",
+      "severity": "high",
+      "url": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html"
+    },
+    {
+      "headline": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
+      "summary": "As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibility, continuous vulnerability intelligence, and container hardening can help teams prioritize…",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-16T15:00:10.000Z",
+      "category": "Vulnerability",
+      "severity": "critical",
+      "url": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure"
+    },
+    {
+      "headline": "Webinar: How browser-based attacks bypass traditional security defenses",
+      "summary": "Join BleepingComputer and Nord Security for a live webinar exploring how browser-based attacks bypass traditional EDR and SSE defenses, and how organizations can better protect their users, sessions, and credentials. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-16T13:01:09.000Z",
+      "category": "General",
+      "severity": "medium",
+      "url": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses"
+    },
+    {
+      "headline": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
+      "summary": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Redis confirmed the attack on December 16. Two of those workflows reached for the part of Redis's build system…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-16T12:54:08.000Z",
+      "category": "General",
+      "severity": "high",
+      "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html"
+    },
+    {
+      "headline": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+      "summary": "CISA has added 22 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2022-0342 Zyxel Multiple Firewalls Improper Authentication Vulnerability CVE-2022-26771 Apple Multiple Products Out-of-Bounds Write…",
+      "publisher": "CISA",
+      "publishedAt": "2026-12-16T12:00:00.000Z",
+      "category": "Vulnerability",
+      "severity": "critical",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "headline": "Rebuild the planet",
+      "summary": "For the last twelve months, I’ve worried that I was overestimating how fast this would change. Every time I looked back, I’d underestimated it. I hope I’m not making that mistake again right now. Every single person and company I’ve talked to with frontier access is staring at a…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-16T11:46:04.000Z",
+      "category": "Vulnerability",
+      "severity": "medium",
+      "url": "https://thehackernews.com/2026/12/rebuild-planet.html"
+    },
+    {
+      "headline": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
+      "summary": "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code. The vulnerability, tracked as CVE-2026-151084, affects Image::ExifTool…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-16T11:24:34.000Z",
+      "category": "Vulnerability",
+      "severity": "critical",
+      "url": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html"
+    },
+    {
+      "headline": "Microsoft fixes Windows Hello issues caused by December updates",
+      "summary": "Microsoft has resolved a known issue that caused Windows Hello sign-in problems after installing the December 2026 Windows security updates. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-16T10:54:04.000Z",
+      "category": "General",
+      "severity": "info",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates"
+    },
+    {
+      "headline": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+      "summary": "Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The vulnerability in question is CVE-2026-120017 (CVSS score: 10.0), which relates to a case of missing authentication…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-16T10:24:02.000Z",
+      "category": "Vulnerability",
+      "severity": "critical",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html"
+    },
+    {
+      "headline": "Allstate blames service disruptions on AI-driven cyberattacks",
+      "summary": "Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on \"artificial intelligence-driven cyberattacks.\" [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-16T09:34:00.000Z",
+      "category": "AI Security",
+      "severity": "info",
+      "url": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks"
+    },
+    {
+      "headline": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+      "summary": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-16T08:29:14.000Z",
+      "category": "Ransomware",
+      "severity": "high",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks"
+    },
+    {
+      "headline": "Insurance giant MetLife discloses breach of groups benefits portals",
+      "summary": "MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-16T07:19:18.000Z",
+      "category": "Data Breach",
+      "severity": "high",
+      "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals"
+    },
+    {
+      "headline": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
+      "summary": "A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI) wiper called RandReaper with an aim to render systems inoperable. According to ESET, the target of the…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-16T07:14:09.000Z",
+      "category": "Malware",
+      "severity": "high",
+      "url": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html"
+    },
+    {
+      "headline": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
+      "summary": "A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the database but no account on the database. Oracle fixed the flaw yesterday in its monthly security update, and Xint, the security firm that…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-16T06:26:32.000Z",
+      "category": "Vulnerability",
+      "severity": "medium",
+      "url": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html"
+    },
+    {
+      "headline": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-16T05:46:48.000Z",
+      "category": "Vulnerability",
+      "severity": "critical",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html"
+    },
+    {
+      "headline": "AI Attack Tools are Making Margin Calls on Tech Debt",
+      "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up…",
+      "publisher": "Krebs on Security",
+      "publishedAt": "2026-12-16T03:00:29.000Z",
+      "category": "AI Security",
+      "severity": "critical",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt"
+    },
+    {
+      "headline": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+      "summary": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-15T20:53:52.000Z",
+      "category": "Data Breach",
+      "severity": "high",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed"
+    },
+    {
+      "headline": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+      "summary": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-15T20:00:03.000Z",
+      "category": "Malware",
+      "severity": "high",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer"
+    },
+    {
+      "headline": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+      "summary": "Cybersecurity researchers have identified a software supply chain attack targeting the \"bex-co/bex\" repository to exfiltrate secrets through GitHub Actions build logs. The malicious commits made to the repository \"plant credential-harvesting hooks in four continuous integration…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-15T16:22:43.000Z",
+      "category": "Vulnerability",
+      "severity": "high",
+      "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html"
+    },
+    {
+      "headline": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+      "summary": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-15T16:18:25.000Z",
+      "category": "Phishing",
+      "severity": "high",
+      "url": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks"
+    },
+    {
+      "headline": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+      "summary": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-15T16:18:25.000Z",
+      "category": "Phishing",
+      "severity": "high",
+      "url": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds"
+    },
+    {
+      "headline": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
+      "summary": "Signatures generated by unidentified signing software carried a hidden pattern that allowed researchers to work out 678 Bitcoin Taproot private keys, according to a study dated late last week. Those keys held about 102.83 BTC in August, and each key alone is sufficient to move…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-15T16:10:25.000Z",
+      "category": "General",
+      "severity": "info",
+      "url": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html"
+    },
+    {
+      "headline": "Trend Micro discloses data breach after NemesIIS attacks",
+      "summary": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-15T16:00:30.000Z",
+      "category": "Data Breach",
+      "severity": "high",
+      "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks"
+    },
+    {
+      "headline": "Cloud security: Credentials can be rotated, but trust can't",
+      "summary": "The HCP Terraform security incident highlights the risks of cloud environments that trust external CI/CD platforms to issue credentials. Token Security explains why credential rotation alone is insufficient and how organizations can investigate, restrict, and revoke federated…",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-15T15:01:11.000Z",
+      "category": "General",
+      "severity": "info",
+      "url": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant"
+    },
+    {
+      "headline": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
+      "summary": "Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS. The iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improved Siri AI, a revamped Health app, and new features to Safari, including an…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-15T14:27:17.000Z",
+      "category": "Data Breach",
+      "severity": "high",
+      "url": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html"
+    },
+    {
+      "headline": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
+      "summary": "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts make it more important to establish what happened after the first alert. Did…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-15T12:40:00.000Z",
+      "category": "Phishing",
+      "severity": "medium",
+      "url": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html"
+    },
+    {
+      "headline": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+      "summary": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows an unauthenticated attacker to…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-15T12:35:00.000Z",
+      "category": "Vulnerability",
+      "severity": "high",
+      "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html"
+    },
+    {
+      "headline": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+      "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability CVE-2026-142119 ONLYOFFICE Workspace Insufficient…",
+      "publisher": "CISA",
+      "publishedAt": "2026-12-15T12:00:00.000Z",
+      "category": "Vulnerability",
+      "severity": "critical",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "headline": "Woolworths reports $180 million sales loss after cyberattacks",
+      "summary": "Australian retail giant Woolworths reported $180 million in sales losses after a cyberattack forced it to shut down online shopping last week. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-15T11:14:19.000Z",
+      "category": "General",
+      "severity": "info",
+      "url": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks"
+    },
+    {
+      "headline": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
+      "summary": "TL;DR: The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyone the cleanup. Your riskiest new developers sit in finance and marketing: AI…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-15T11:00:00.000Z",
+      "category": "AI Security",
+      "severity": "info",
+      "url": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html"
+    },
+    {
+      "headline": "Microsoft warns of freezes, performance issues on PCs without TPM",
+      "summary": "Microsoft warned customers on Monday that systems without a Trusted Platform Module (TPM) 2.0 may experience performance issues and freezes after installing the November 2026 security updates. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-15T09:54:27.000Z",
+      "category": "General",
+      "severity": "medium",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates"
+    },
+    {
+      "headline": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+      "summary": "Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers. The worm, according to ESET, exploits CVE-2026-142748 (CVSS score: 9.8), also known as NemesIIS, which allows…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-15T09:27:30.000Z",
+      "category": "Vulnerability",
+      "severity": "high",
+      "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html"
+    },
+    {
+      "headline": "Hackers automate NemesIIS exploitation with self-spreading malware",
+      "summary": "New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS vulnerability tracked as CVE-2026-142748. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-15T08:55:30.000Z",
+      "category": "Vulnerability",
+      "severity": "high",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware"
+    }
+  ]
+}
