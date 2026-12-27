@@ -1,0 +1,967 @@
+{
+  "schemaVersion": 1,
+  "lastAttemptAt": "2026-12-27T00:01:21.525Z",
+  "lastSuccessAt": "2026-12-27T00:01:21.525Z",
+  "sources": [
+    {
+      "id": "cisa-alerts",
+      "publisher": "CISA",
+      "status": "ok",
+      "error": null,
+      "lastSuccessAt": "2026-12-27T00:01:21.525Z",
+      "articleCount": 30,
+      "etag": null,
+      "lastModified": null
+    },
+    {
+      "id": "cisa-news",
+      "publisher": "CISA",
+      "status": "ok",
+      "error": null,
+      "lastSuccessAt": "2026-12-27T00:01:21.525Z",
+      "articleCount": 10,
+      "etag": null,
+      "lastModified": null
+    },
+    {
+      "id": "bleepingcomputer",
+      "publisher": "BleepingComputer",
+      "status": "ok",
+      "error": null,
+      "lastSuccessAt": "2026-12-27T00:01:21.525Z",
+      "articleCount": 15,
+      "etag": "a8fd9e5e91876b66076b08a8480ac2e6",
+      "lastModified": "Sat, 26 Dec 2026 23:59:16 GMT"
+    },
+    {
+      "id": "thehackernews",
+      "publisher": "The Hacker News",
+      "status": "ok",
+      "error": null,
+      "lastSuccessAt": "2026-12-27T00:01:21.525Z",
+      "articleCount": 50,
+      "etag": null,
+      "lastModified": "Sat, 26 Dec 2026 23:30:40 GMT"
+    },
+    {
+      "id": "krebs",
+      "publisher": "Krebs on Security",
+      "status": "ok",
+      "error": null,
+      "lastSuccessAt": "2026-12-27T00:01:21.525Z",
+      "articleCount": 0,
+      "etag": null,
+      "lastModified": "Tue, 22 Dec 2026 18:22:31 GMT"
+    },
+    {
+      "id": "tsec",
+      "publisher": "tsec.ai",
+      "status": "unavailable",
+      "error": "No RSS feed published",
+      "lastSuccessAt": null,
+      "articleCount": 0
+    }
+  ],
+  "articles": [
+    {
+      "headline": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+      "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-26T16:49:38.000Z",
+      "category": "AI Security",
+      "severity": "info",
+      "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack"
+    },
+    {
+      "headline": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+      "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-26T15:32:34.000Z",
+      "category": "Vulnerability",
+      "severity": "high",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals"
+    },
+    {
+      "headline": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+      "summary": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-26T14:31:40.000Z",
+      "category": "General",
+      "severity": "info",
+      "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51"
+    },
+    {
+      "headline": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+      "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-26T08:47:44.000Z",
+      "category": "Data Breach",
+      "severity": "high",
+      "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html"
+    },
+    {
+      "headline": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+      "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer was present on the retailer's checkout…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-26T06:46:11.000Z",
+      "category": "General",
+      "severity": "high",
+      "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html"
+    },
+    {
+      "headline": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+      "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed Operation HAECHI-VII, took place between July…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-25T22:10:54.000Z",
+      "category": "Phishing",
+      "severity": "medium",
+      "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html"
+    },
+    {
+      "headline": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+      "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-25T18:28:52.000Z",
+      "category": "General",
+      "severity": "medium",
+      "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html"
+    },
+    {
+      "headline": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+      "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-25T17:19:21.000Z",
+      "category": "Vulnerability",
+      "severity": "high",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
+    },
+    {
+      "headline": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+      "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-25T15:53:47.000Z",
+      "category": "Vulnerability",
+      "severity": "critical",
+      "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html"
+    },
+    {
+      "headline": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+      "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-25T15:21:32.000Z",
+      "category": "Malware",
+      "severity": "high",
+      "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux"
+    },
+    {
+      "headline": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+      "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \"It keeps the command set and response formats of…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-25T10:01:01.000Z",
+      "category": "Malware",
+      "severity": "high",
+      "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html"
+    },
+    {
+      "headline": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+      "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal, is one of three…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-25T09:15:38.000Z",
+      "category": "Vulnerability",
+      "severity": "medium",
+      "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html"
+    },
+    {
+      "headline": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+      "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the flaw, tracked as CVE-2026-114015, on Monday…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-25T06:53:34.000Z",
+      "category": "Vulnerability",
+      "severity": "medium",
+      "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html"
+    },
+    {
+      "headline": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+      "summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-25T06:09:38.000Z",
+      "category": "Data Breach",
+      "severity": "high",
+      "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html"
+    },
+    {
+      "headline": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+      "summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-25T05:46:28.000Z",
+      "category": "Malware",
+      "severity": "high",
+      "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html"
+    },
+    {
+      "headline": "Singapore healthcare data breach impacts 1.1 million people",
+      "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-24T20:35:45.000Z",
+      "category": "Data Breach",
+      "severity": "high",
+      "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people"
+    },
+    {
+      "headline": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+      "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company said…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-24T16:02:30.000Z",
+      "category": "Vulnerability",
+      "severity": "critical",
+      "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
+    },
+    {
+      "headline": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+      "summary": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries. Guardio Labs, which shared its findings with…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-24T14:09:37.000Z",
+      "category": "Malware",
+      "severity": "medium",
+      "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html"
+    },
+    {
+      "headline": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+      "summary": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks, researchers were able to get…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-24T14:06:20.000Z",
+      "category": "Malware",
+      "severity": "high",
+      "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html"
+    },
+    {
+      "headline": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+      "summary": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-24T14:00:43.000Z",
+      "category": "Data Breach",
+      "severity": "high",
+      "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers"
+    },
+    {
+      "headline": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+      "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-24T13:02:50.000Z",
+      "category": "Vulnerability",
+      "severity": "critical",
+      "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks"
+    },
+    {
+      "headline": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+      "summary": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-24T10:50:25.000Z",
+      "category": "Vulnerability",
+      "severity": "medium",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw"
+    },
+    {
+      "headline": "MongoDB warns of critical flaw enabling admin password resets",
+      "summary": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-24T09:49:51.000Z",
+      "category": "Vulnerability",
+      "severity": "critical",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords"
+    },
+    {
+      "headline": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+      "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign involves more than 40 systematically named…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-24T09:24:19.000Z",
+      "category": "AI Security",
+      "severity": "medium",
+      "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html"
+    },
+    {
+      "headline": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+      "summary": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-107101 (CVSS score: 9.2) - An authentication bypass via host…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-24T09:24:16.000Z",
+      "category": "Vulnerability",
+      "severity": "critical",
+      "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html"
+    },
+    {
+      "headline": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+      "summary": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a session signed with the AES-GMAC algorithm could forge session…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-24T06:32:03.000Z",
+      "category": "Vulnerability",
+      "severity": "medium",
+      "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
+    },
+    {
+      "headline": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-24T05:48:28.000Z",
+      "category": "Vulnerability",
+      "severity": "critical",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"
+    },
+    {
+      "headline": "Casio says Yotpo breach exposed 1.35 million customer records",
+      "summary": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-23T20:56:29.000Z",
+      "category": "Data Breach",
+      "severity": "high",
+      "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records"
+    },
+    {
+      "headline": "Australian agencies pause online services over holidays to thwart hackers",
+      "summary": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-23T20:19:22.000Z",
+      "category": "General",
+      "severity": "medium",
+      "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers"
+    },
+    {
+      "headline": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+      "summary": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-23T19:36:16.000Z",
+      "category": "Vulnerability",
+      "severity": "medium",
+      "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html"
+    },
+    {
+      "headline": "W3C resets all account passwords after hackers breach its systems",
+      "summary": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-23T18:33:14.000Z",
+      "category": "Data Breach",
+      "severity": "high",
+      "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems"
+    },
+    {
+      "headline": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+      "summary": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-23T17:40:49.000Z",
+      "category": "General",
+      "severity": "medium",
+      "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards"
+    },
+    {
+      "headline": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+      "summary": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. \"Via a single corrupted agent, a single or small group of threat actors are taking over…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-23T16:50:51.000Z",
+      "category": "Malware",
+      "severity": "medium",
+      "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html"
+    },
+    {
+      "headline": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+      "summary": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account. MongoDB disclosed the flaw, tracked as CVE-2026-155101, yesterday and says it…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-23T16:09:00.000Z",
+      "category": "Vulnerability",
+      "severity": "critical",
+      "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html"
+    },
+    {
+      "headline": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+      "summary": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the company said in an advisory yesterday. The flaw is reachable by any user with…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-23T15:43:25.000Z",
+      "category": "Vulnerability",
+      "severity": "critical",
+      "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html"
+    },
+    {
+      "headline": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+      "summary": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and replace legitimate downloads with malware that…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-23T15:29:06.000Z",
+      "category": "Malware",
+      "severity": "high",
+      "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html"
+    },
+    {
+      "headline": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+      "summary": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-23T15:00:10.000Z",
+      "category": "Vulnerability",
+      "severity": "high",
+      "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks"
+    },
+    {
+      "headline": "Game marketplace itch.io discloses data breach affecting early users",
+      "summary": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-23T13:54:39.000Z",
+      "category": "Data Breach",
+      "severity": "high",
+      "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users"
+    },
+    {
+      "headline": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+      "summary": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated. An attacker needed only a DNSSEC-signed domain of their own to make a…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-23T12:56:04.000Z",
+      "category": "Vulnerability",
+      "severity": "medium",
+      "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html"
+    },
+    {
+      "headline": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+      "summary": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user to read kernel memory on systems that allow that user to…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-23T12:16:48.000Z",
+      "category": "Vulnerability",
+      "severity": "medium",
+      "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html"
+    },
+    {
+      "headline": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+      "summary": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday. It has restricted the access it found, is still seeing attempts to use the exposed credentials, and has identified no additional…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-23T12:09:21.000Z",
+      "category": "Data Breach",
+      "severity": "high",
+      "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html"
+    },
+    {
+      "headline": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+      "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation.&nbsp; CVE-2026-125615 Six Apart Movable Type OS Command Injection Vulnerability&nbsp; CVE-2026-144980 Six Apart Movable Type Observable…",
+      "publisher": "CISA",
+      "publishedAt": "2026-12-23T12:00:00.000Z",
+      "category": "Vulnerability",
+      "severity": "critical",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "headline": "Why Helpdesk Verification Has to Work Both Ways",
+      "summary": "A Teams message arrives from \"IT Service Desk.\" Teams marks the sender as external, but the request sounds routine. There's a problem with the employee's mailbox, and IT needs a quick remote session to fix it. Could they open Quick Assist and enter the code IT is about to send?…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-23T11:43:04.000Z",
+      "category": "Phishing",
+      "severity": "info",
+      "url": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html"
+    },
+    {
+      "headline": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+      "summary": "A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains. This includes the website of Khaleej Times (\"khaleejtimes[.]com\"), one of the Gulf's largest English-language…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-23T11:41:17.000Z",
+      "category": "Vulnerability",
+      "severity": "high",
+      "url": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html"
+    },
+    {
+      "headline": "Financial services giant Voya discloses data breach affecting advisors",
+      "summary": "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-23T10:40:05.000Z",
+      "category": "Data Breach",
+      "severity": "high",
+      "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info"
+    },
+    {
+      "headline": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+      "summary": "The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the database company hired to investigate. The services that had…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-23T10:00:46.000Z",
+      "category": "General",
+      "severity": "high",
+      "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html"
+    },
+    {
+      "headline": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+      "summary": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-23T09:34:17.000Z",
+      "category": "Vulnerability",
+      "severity": "critical",
+      "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks"
+    },
+    {
+      "headline": "Man pleads guilty to laundering crypto stolen in $190 million heist",
+      "summary": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-23T08:30:49.000Z",
+      "category": "Nation-State",
+      "severity": "high",
+      "url": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist"
+    },
+    {
+      "headline": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
+      "summary": "WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday. The upgrade pairs the existing encryption with newer methods designed to withstand future quantum computers…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-23T08:21:46.000Z",
+      "category": "General",
+      "severity": "info",
+      "url": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html"
+    },
+    {
+      "headline": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+      "summary": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said. That means replacing the stolen credentials alone can leave…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-23T08:06:55.000Z",
+      "category": "Data Breach",
+      "severity": "high",
+      "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html"
+    },
+    {
+      "headline": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+      "summary": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-22T22:32:06.000Z",
+      "category": "Data Breach",
+      "severity": "high",
+      "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records"
+    },
+    {
+      "headline": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+      "summary": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-22T21:25:12.000Z",
+      "category": "Data Breach",
+      "severity": "high",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data"
+    },
+    {
+      "headline": "German police investigate teen behind AI-built Prime Market drug platform",
+      "summary": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-22T18:50:58.000Z",
+      "category": "AI Security",
+      "severity": "info",
+      "url": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform"
+    },
+    {
+      "headline": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+      "summary": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday. The attacker got in…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-22T17:42:41.000Z",
+      "category": "Vulnerability",
+      "severity": "medium",
+      "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html"
+    },
+    {
+      "headline": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+      "summary": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled. The discovery, reported by…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-22T17:31:20.000Z",
+      "category": "Phishing",
+      "severity": "medium",
+      "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html"
+    },
+    {
+      "headline": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+      "summary": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-22T16:32:08.000Z",
+      "category": "AI Security",
+      "severity": "medium",
+      "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials"
+    },
+    {
+      "headline": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+      "summary": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-22T15:36:47.000Z",
+      "category": "Ransomware",
+      "severity": "high",
+      "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft"
+    },
+    {
+      "headline": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+      "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, OX Security, SafeDep, Socket, and StepSecurity, version 3.0.6…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-22T14:53:38.000Z",
+      "category": "AI Security",
+      "severity": "high",
+      "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html"
+    },
+    {
+      "headline": "Archetyp dark web marketplace admin gets nine years in prison",
+      "summary": "The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-22T12:17:34.000Z",
+      "category": "Policy & Guidance",
+      "severity": "info",
+      "url": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison"
+    },
+    {
+      "headline": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+      "summary": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model. Anthropic, which unveiled Claude Opus 5.6 and Sonnet 5.6, said both models are major…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-22T12:01:04.000Z",
+      "category": "AI Security",
+      "severity": "info",
+      "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html"
+    },
+    {
+      "headline": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+      "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-138442 ServiceNow AI Platform Unsafe Reflection Vulnerability CVE-2026-145459 Apple iOS and iPadOS SQL Injection Vulnerability These…",
+      "publisher": "CISA",
+      "publishedAt": "2026-12-22T12:00:00.000Z",
+      "category": "Vulnerability",
+      "severity": "critical",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "headline": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+      "summary": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its MopMonk AI research unit for offensive security…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-22T12:00:00.000Z",
+      "category": "Vulnerability",
+      "severity": "medium",
+      "url": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html"
+    },
+    {
+      "headline": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+      "summary": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-22T11:11:31.000Z",
+      "category": "AI Security",
+      "severity": "info",
+      "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack"
+    },
+    {
+      "headline": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+      "summary": "Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-22T10:05:05.000Z",
+      "category": "Vulnerability",
+      "severity": "critical",
+      "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks"
+    },
+    {
+      "headline": "US charges ShinyHunters members with operating BreachForums hacker forum",
+      "summary": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-22T09:01:11.000Z",
+      "category": "Data Breach",
+      "severity": "medium",
+      "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation"
+    },
+    {
+      "headline": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+      "summary": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. The flaw is in uhttpd, the web server enabled by default alongside LuCI, the browser interface for…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-22T08:51:20.000Z",
+      "category": "Vulnerability",
+      "severity": "critical",
+      "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html"
+    },
+    {
+      "headline": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
+      "summary": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally returned in December 2025, has charged Adel Zohair El Mainy (aka Yuro and YuroSH)…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-22T07:33:08.000Z",
+      "category": "Ransomware",
+      "severity": "info",
+      "url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html"
+    },
+    {
+      "headline": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+      "summary": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-22T02:39:40.000Z",
+      "category": "Vulnerability",
+      "severity": "critical",
+      "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html"
+    },
+    {
+      "headline": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+      "summary": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026. The campaign is being tracked by the tech giant under the…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-22T02:28:11.000Z",
+      "category": "AI Security",
+      "severity": "info",
+      "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html"
+    },
+    {
+      "headline": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+      "summary": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets. \"As a precautionary measure, we have temporarily taken our platform offline while our technical teams investigate…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-22T02:26:28.000Z",
+      "category": "General",
+      "severity": "medium",
+      "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html"
+    },
+    {
+      "headline": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+      "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a…",
+      "publisher": "Krebs on Security",
+      "publishedAt": "2026-12-21T23:05:56.000Z",
+      "category": "Ransomware",
+      "severity": "info",
+      "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge"
+    },
+    {
+      "headline": "Yazio data breach exposes personal data of 26.5 million users",
+      "summary": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-21T23:00:16.000Z",
+      "category": "Data Breach",
+      "severity": "high",
+      "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users"
+    },
+    {
+      "headline": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
+      "summary": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a group wedding. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-21T21:02:55.000Z",
+      "category": "AI Security",
+      "severity": "info",
+      "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding"
+    },
+    {
+      "headline": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
+      "summary": "An operation believed to serve China's interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-21T19:02:59.000Z",
+      "category": "AI Security",
+      "severity": "medium",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies"
+    },
+    {
+      "headline": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+      "summary": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer advisory. Credentials harvested in the attack have been used against a limited…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-21T18:53:31.000Z",
+      "category": "Policy & Guidance",
+      "severity": "high",
+      "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html"
+    },
+    {
+      "headline": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
+      "summary": "A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group's own former members. They named the targets for the first time at the suspect's first…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-21T18:33:29.000Z",
+      "category": "General",
+      "severity": "medium",
+      "url": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html"
+    },
+    {
+      "headline": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
+      "summary": "A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone's owner tapping or opening anything, security researcher Gabriele Digregorio has shown. The attack begins with a bug in how the app saves incoming…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-21T18:09:44.000Z",
+      "category": "Vulnerability",
+      "severity": "medium",
+      "url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html"
+    },
+    {
+      "headline": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
+      "summary": "A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion of the group's victimology footprint. The activity, observed by Russian security vendor Kaspersky in October 2026, involves the deployment…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-21T17:56:57.000Z",
+      "category": "Phishing",
+      "severity": "medium",
+      "url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html"
+    },
+    {
+      "headline": "LastPass warns of new phishing attacks targeting master passwords",
+      "summary": "LastPass is warning users about a phishing campaign that targets master passwords and multi-factor authentication (MFA) codes through messages posing as security notifications. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-21T16:01:21.000Z",
+      "category": "Phishing",
+      "severity": "medium",
+      "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords"
+    },
+    {
+      "headline": "Coinbase discloses vendor data breach exposing KYC verification info",
+      "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-21T15:26:55.000Z",
+      "category": "Data Breach",
+      "severity": "high",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info"
+    },
+    {
+      "headline": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+      "summary": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it. The newer stuff isn't much more reassuring. A job interview can end in a company breach. An…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-21T15:10:41.000Z",
+      "category": "AI Security",
+      "severity": "high",
+      "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+    },
+    {
+      "headline": "Why Infostealer-Stolen Passwords Outlive the Infection",
+      "summary": "Passwords stolen by infostealers can remain usable for months or even years after the original infection has been remediated. Specops Software examines why these credentials pose a lasting threat and how organizations can detect exposed passwords and prevent their continued use…",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-21T15:01:11.000Z",
+      "category": "Malware",
+      "severity": "high",
+      "url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection"
+    },
+    {
+      "headline": "Nestlé data breach exposed information of 1 million accounts",
+      "summary": "Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole the email addresses and other personal information of more than 1 million accounts. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-21T12:56:24.000Z",
+      "category": "Data Breach",
+      "severity": "high",
+      "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts"
+    },
+    {
+      "headline": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+      "summary": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer on Windows machines, and it pushed the site's rankings up…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-21T12:29:54.000Z",
+      "category": "Malware",
+      "severity": "high",
+      "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html"
+    },
+    {
+      "headline": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
+      "summary": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday. The clearest exposure is the API key that the Gemini CLI's test jobs…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-21T12:21:36.000Z",
+      "category": "General",
+      "severity": "high",
+      "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html"
+    },
+    {
+      "headline": "European railway operator Eurostar discloses data breach",
+      "summary": "Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-21T11:38:02.000Z",
+      "category": "Data Breach",
+      "severity": "high",
+      "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach"
+    },
+    {
+      "headline": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
+      "summary": "Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx. The threat leads to the deployment of GhostBroker on Android devices and DarkSwordBroker on iPhones…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-21T11:30:25.000Z",
+      "category": "Phishing",
+      "severity": "medium",
+      "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html"
+    },
+    {
+      "headline": "Your Post-Quantum Migration Needs Five Deadlines",
+      "summary": "Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027. Both moves followed a week of AI-driven cryptography news. On Nov. 30, Anthropic published a theoretical quantum attack on the math behind ML-KEM and…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-21T11:30:00.000Z",
+      "category": "Policy & Guidance",
+      "severity": "medium",
+      "url": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html"
+    },
+    {
+      "headline": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
+      "summary": "The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) actors targeting development operations (DevOps) employees of blockchain and…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-21T07:27:23.000Z",
+      "category": "Nation-State",
+      "severity": "medium",
+      "url": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html"
+    },
+    {
+      "headline": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+      "summary": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing multi-factor authentication (MFA). [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-21T03:53:54.000Z",
+      "category": "Vulnerability",
+      "severity": "high",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts"
+    },
+    {
+      "headline": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+      "summary": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-20T15:26:44.000Z",
+      "category": "Nation-State",
+      "severity": "high",
+      "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector"
+    },
+    {
+      "headline": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+      "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects…",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-19T15:26:32.000Z",
+      "category": "Malware",
+      "severity": "medium",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware"
+    },
+    {
+      "headline": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+      "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-19T15:17:34.000Z",
+      "category": "Data Breach",
+      "severity": "high",
+      "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003"
+    },
+    {
+      "headline": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+      "summary": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is not out of the flaw's reach just because Multipath TCP is…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-19T07:23:54.000Z",
+      "category": "Vulnerability",
+      "severity": "critical",
+      "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html"
+    },
+    {
+      "headline": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+      "summary": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. \"This will help personalise your experience and show you better content, including…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-19T06:57:04.000Z",
+      "category": "AI Security",
+      "severity": "high",
+      "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html"
+    },
+    {
+      "headline": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of…",
+      "publisher": "The Hacker News",
+      "publishedAt": "2026-12-19T06:49:06.000Z",
+      "category": "Vulnerability",
+      "severity": "critical",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html"
+    },
+    {
+      "headline": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+      "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-18T22:41:27.000Z",
+      "category": "Data Breach",
+      "severity": "high",
+      "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients"
+    },
+    {
+      "headline": "FreshBooks takes accounting platform offline after security threat",
+      "summary": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-18T21:11:31.000Z",
+      "category": "General",
+      "severity": "info",
+      "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat"
+    },
+    {
+      "headline": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+      "summary": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-18T20:12:09.000Z",
+      "category": "General",
+      "severity": "info",
+      "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales"
+    },
+    {
+      "headline": "Side-channel attack could leak 1Password vault data to any site",
+      "summary": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]",
+      "publisher": "BleepingComputer",
+      "publishedAt": "2026-12-18T19:54:51.000Z",
+      "category": "Data Breach",
+      "severity": "high",
+      "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site"
+    }
+  ]
+}
